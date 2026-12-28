@@ -1,0 +1,23 @@
+{
+  "name": "algiers-chronicles",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/*",
+    "packages/*",
+    "tools/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w web-client",
+    "server": "npm run dev -w online-server",
+    "map": "npm run import -w osm-algiers",
+    "check": "tsc && tsx apps/web-client/smoke.ts",
+    "build": "npm run build -w web-client"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.0",
+    "tsx": "^4.20.0",
+    "@types/node": "^22.0.0",
+    "@types/ws": "^8.18.0"
+  }
+}
